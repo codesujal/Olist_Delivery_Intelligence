@@ -49,6 +49,7 @@ python src/features.py
 python src/train.py
 python src/evaluate.py
 streamlit run app/app.py
+```
 
 ## BI Dashboard & Key Findings (`bi/`)
 
