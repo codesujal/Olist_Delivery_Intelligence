@@ -6,3 +6,4 @@ data/raw/
 data/processed/
 data/bi/
 .DS_Store
+.pytest_cache/
