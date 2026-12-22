@@ -15,7 +15,7 @@ End-to-end logistics risk engine built on the Kaggle Olist Brazilian E-Commerce 
 4. **Temporal Modeling & Calibration (`src/train.py`, `src/evaluate.py`)**
    - Strict chronological split: Train (`2016-09 → 2018-04`, `9.02%` late), Val (`2018-04 → 2018-06`, `5.38%` late), Test (`2018-06 → 2018-08`, `6.60%` late).
    - Ablation showed monotonic history counts and raw `purchase_month` caused temporal overfitting under base-rate shift; Platt-calibrated Logistic Regression generalized best.
-5. **Interactive Risk Engine (`app.py`)**
+5. **Interactive Risk Engine (`app/app.py`)**
    - Streamlit interface for simulating checkout-time late delivery probability and viewing holdout evaluation curves.
 
 ## Chronological Holdout Results
@@ -48,4 +48,4 @@ psql -h localhost -U postgres -d olist_db -f sql/03_business_kpis.sql
 python src/features.py
 python src/train.py
 python src/evaluate.py
-streamlit run app.py
+streamlit run app/app.py
