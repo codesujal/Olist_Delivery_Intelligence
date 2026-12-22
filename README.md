@@ -49,3 +49,16 @@ python src/features.py
 python src/train.py
 python src/evaluate.py
 streamlit run app/app.py
+
+## BI Dashboard & Key Findings (`bi/`)
+
+Built a 4-page Power BI executive report (`bi/olist_dashboard.pbix`, exported as `bi/olist_bi_report_2.pdf`) powered by pre-aggregated PostgreSQL views (`sql/04_bi_exports.sql`):
+
+- **Overall Delivery Performance (Order-Weighted):** `96,456` clean delivered orders, `12.56` average delivery days, `8.11%` late delivery rate, and `4.15` average review score across routes.
+- **Temporal Delay Spikes:** Late-delivery rates spiked sharply in **November 2017 (~14%)** and **February–March 2018 (>21%)** before dropping in mid-2018—explaining the base-rate shift observed across the chronological ML split (`9.02%` Train → `5.38%` Val → `6.60%` Test).
+- **Highest-Risk Routes (≥50 orders):**
+  - `SP -> AL`: **26.17%** late (`256` orders, `25.03` avg days vs. `31.74` est.)
+  - `MA -> SP`: **25.03%** late
+  - `RJ -> CE`: **22.22%** late (`54` orders, `24.92` avg days vs. `29.99` est.)
+  - `SP -> MA`: **21.34%** late (`492` orders, `22.07` avg days vs. `30.08` est.)
+- **Highest-Delay Categories (≥50 orders):** Led by `audio`, `fashion_underwear_beach`, `home_confort`, and `books_technical` (note: raw Olist category strings retain minor typos such as `home_confort` and `costruction_tools_*`).
