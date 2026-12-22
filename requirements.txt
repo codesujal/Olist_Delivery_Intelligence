@@ -1,0 +1,10 @@
+pandas
+numpy
+psycopg2-binary
+sqlalchemy
+python-dotenv
+scikit-learn
+lightgbm
+joblib
+matplotlib
+streamlit

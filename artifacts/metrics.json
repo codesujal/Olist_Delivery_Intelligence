@@ -1,0 +1,62 @@
+[
+  {
+    "model": "Dummy (Prior)",
+    "roc_auc": 0.5,
+    "pr_auc": 0.066,
+    "brier": 0.0622,
+    "prec": 0.0,
+    "f1": 0.0,
+    "thresh": 0.5,
+    "tp": 0,
+    "fp": 0,
+    "savings_brl": 0.0
+  },
+  {
+    "model": "LogReg (Base)",
+    "roc_auc": 0.6749,
+    "pr_auc": 0.1223,
+    "brier": 0.064,
+    "prec": 0.1047,
+    "f1": 0.168,
+    "thresh": 0.11,
+    "tp": 407,
+    "fp": 3482,
+    "savings_brl": -3390.0
+  },
+  {
+    "model": "LogReg (+Hist)",
+    "roc_auc": 0.6524,
+    "pr_auc": 0.1147,
+    "brier": 0.0618,
+    "prec": 0.0935,
+    "f1": 0.1273,
+    "thresh": 0.11,
+    "tp": 190,
+    "fp": 1841,
+    "savings_brl": -4815.0
+  },
+  {
+    "model": "LightGBM (Base)",
+    "roc_auc": 0.5483,
+    "pr_auc": 0.0754,
+    "brier": 0.0683,
+    "prec": 0.0605,
+    "f1": 0.1001,
+    "thresh": 0.1,
+    "tp": 275,
+    "fp": 4267,
+    "savings_brl": -31005.0
+  },
+  {
+    "model": "LightGBM (+Hist)",
+    "roc_auc": 0.4837,
+    "pr_auc": 0.0654,
+    "brier": 0.0644,
+    "prec": 0.0722,
+    "f1": 0.0961,
+    "thresh": 0.11,
+    "tp": 137,
+    "fp": 1760,
+    "savings_brl": -9960.0
+  }
+]
